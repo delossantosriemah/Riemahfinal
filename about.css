@@ -86,9 +86,6 @@ body {
   font-family: 'Jaini Purva', cursive;
   font-size: 36px;
   margin-bottom: 20px;
-  background: linear-gradient(to right, #ff4da6, #4d94ff);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
 }
 
 .about-text p {
