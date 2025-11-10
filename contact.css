@@ -85,9 +85,6 @@ body {
 .contact-section h2 {
   font-size: 30px;
   margin-bottom: 10px;
-  background: linear-gradient(to right, #ff4da6, #4d94ff);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
 }
 
 .contact-section p {
